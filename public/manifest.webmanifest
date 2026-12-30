@@ -1,0 +1,20 @@
+{
+  "name": "ARSU SOLAR — Hybrid Solar PV Suite",
+  "short_name": "ARSU SOLAR",
+  "description": "Hybrid, On-Grid & Off-Grid Solar PV sizing with MPPT calculator, net metering, real-time block diagram, diversity factor & BOM quotation generator.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1c6c56",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "business", "productivity"]
+}

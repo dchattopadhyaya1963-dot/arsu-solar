@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <!-- Deep emerald premium background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#135c48" />
+      <stop offset="52%" stop-color="#0b3b2e" />
+      <stop offset="100%" stop-color="#051e18" />
+    </linearGradient>
+
+    <!-- Ambient warm glow behind the sun -->
+    <radialGradient id="haloGlow" cx="50%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.54" />
+      <stop offset="48%" stop-color="#f59e0b" stop-opacity="0.22" />
+      <stop offset="80%" stop-color="#d97706" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Rich golden sun disk -->
+    <radialGradient id="sunCore" cx="38%" cy="30%" r="74%">
+      <stop offset="0%" stop-color="#fffde7" />
+      <stop offset="30%" stop-color="#fef08a" />
+      <stop offset="66%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </radialGradient>
+
+    <!-- Primary sunburst ray gradient -->
+    <linearGradient id="rayGold" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="55%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+
+    <!-- Inner specular ring -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#fbbf24" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#92400e" stop-opacity="0.68" />
+    </linearGradient>
+
+    <!-- Deep emerald monogram gradient -->
+    <linearGradient id="monoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f4c3a" />
+      <stop offset="100%" stop-color="#041b15" />
+    </linearGradient>
+
+    <!-- Solar panel glass gradient -->
+    <linearGradient id="panelGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf9" />
+      <stop offset="50%" stop-color="#d5efe6" />
+      <stop offset="100%" stop-color="#b4e0d2" />
+    </linearGradient>
+
+    <!-- Diagonal glass sheen -->
+    <linearGradient id="panelSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="dropShadow" x="-18%" y="-18%" width="136%" height="136%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.42" />
+    </filter>
+    <filter id="panelShadow" x="-12%" y="-15%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#02140f" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <!-- Squircle Icon Canvas -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <rect x="6" y="6" width="500" height="500" rx="106" fill="none" stroke="#34d399" stroke-opacity="0.18" stroke-width="2" />
+
+  <!-- Ambient Golden Halo Behind Rising Sun -->
+  <circle cx="256" cy="198" r="218" fill="url(#haloGlow)" />
+
+  <!-- Rising Radiant Sun with AS Monogram -->
+  <g filter="url(#dropShadow)">
+    <!-- 8 Primary Sunburst Rays -->
+    <g fill="url(#rayGold)">
+      <path d="M 256 26 L 270 76 L 242 76 Z" />
+      <path d="M 256 26 L 270 76 L 242 76 Z" transform="rotate(45 256 198)" />
+      <path d="M 256 26 L 270 76 L 242 76 Z" transform="rotate(90 256 198)" />
+      <path d="M 256 26 L 270 76 L 242 76 Z" transform="rotate(135 256 198)" />
+      <path d="M 256 26 L 270 76 L 242 76 Z" transform="rotate(180 256 198)" />
+      <path d="M 256 26 L 270 76 L 242 76 Z" transform="rotate(225 256 198)" />
+      <path d="M 256 26 L 270 76 L 242 76 Z" transform="rotate(270 256 198)" />
+      <path d="M 256 26 L 270 76 L 242 76 Z" transform="rotate(315 256 198)" />
+    </g>
+
+    <!-- 8 Secondary Offset Rays -->
+    <g fill="#fde047" opacity="0.88">
+      <path d="M 256 48 L 265 80 L 247 80 Z" transform="rotate(22.5 256 198)" />
+      <path d="M 256 48 L 265 80 L 247 80 Z" transform="rotate(67.5 256 198)" />
+      <path d="M 256 48 L 265 80 L 247 80 Z" transform="rotate(112.5 256 198)" />
+      <path d="M 256 48 L 265 80 L 247 80 Z" transform="rotate(157.5 256 198)" />
+      <path d="M 256 48 L 265 80 L 247 80 Z" transform="rotate(202.5 256 198)" />
+      <path d="M 256 48 L 265 80 L 247 80 Z" transform="rotate(247.5 256 198)" />
+      <path d="M 256 48 L 265 80 L 247 80 Z" transform="rotate(292.5 256 198)" />
+      <path d="M 256 48 L 265 80 L 247 80 Z" transform="rotate(337.5 256 198)" />
+    </g>
+
+    <!-- Dark collar ring separating rays from sun core -->
+    <circle cx="256" cy="198" r="120" fill="#072820" />
+
+    <!-- Main Sun Disk -->
+    <circle cx="256" cy="198" r="112" fill="url(#sunCore)" />
+  </g>
+
+  <!-- Precision Orbit Ring Inside Sun -->
+  <circle cx="256" cy="198" r="99" fill="none" stroke="url(#ringGrad)" stroke-width="3.5" />
+  <circle cx="256" cy="112" r="4" fill="#fffbeb" opacity="0.88" />
+
+  <!-- Bold "AS" Monogram Inside Upper/Center Sun (cleanly above solar panel) -->
+  <g transform="translate(256, 206)">
+    <text
+      x="0"
+      y="20"
+      text-anchor="middle"
+      font-family="'Inter', 'Segoe UI', 'Arial Black', sans-serif"
+      font-size="112"
+      font-weight="900"
+      letter-spacing="-5"
+      fill="#fffbeb"
+      opacity="0.48"
+      dy="2.5"
+    >AS</text>
+    <text
+      x="0"
+      y="20"
+      text-anchor="middle"
+      font-family="'Inter', 'Segoe UI', 'Arial Black', sans-serif"
+      font-size="112"
+      font-weight="900"
+      letter-spacing="-5"
+      fill="url(#monoGrad)"
+    >AS</text>
+  </g>
+
+  <!-- Foreground Angled Solar PV Panel Array (from earlier emblem) -->
+  <g filter="url(#panelShadow)">
+    <!-- Mounting pedestal behind panel bottom -->
+    <rect x="220" y="420" width="72" height="28" rx="6" fill="#9cd1bf" />
+    <rect x="164" y="442" width="184" height="22" rx="11" fill="#68b69d" />
+
+    <!-- Main Perspective Solar Panel Frame -->
+    <polygon
+      points="118,284 394,284 446,422 66,422"
+      fill="url(#panelGlass)"
+      stroke="#7bc3ac"
+      stroke-width="10"
+      stroke-linejoin="round"
+    />
+
+    <!-- Diagonal crisp sunlight reflection sheen -->
+    <polygon
+      points="118,284 265,284 175,422 66,422"
+      fill="url(#panelSheen)"
+    />
+
+    <!-- Vertical solar cell grid lines (3 columns) -->
+    <line x1="210" y1="284" x2="193" y2="422" stroke="#0f5743" stroke-width="6.5" />
+    <line x1="302" y1="284" x2="319" y2="422" stroke="#0f5743" stroke-width="6.5" />
+
+    <!-- Horizontal solar cell grid lines (3 rows) -->
+    <line x1="101" y1="330" x2="411" y2="330" stroke="#0f5743" stroke-width="6.5" />
+    <line x1="83" y1="376" x2="429" y2="376" stroke="#0f5743" stroke-width="6.5" />
+
+    <!-- Golden horizon accent strip along panel top edge -->
+    <line x1="120" y1="284" x2="392" y2="284" stroke="#fef08a" stroke-width="3.5" opacity="0.85" stroke-linecap="round" />
+  </g>
+</svg>
